@@ -23,7 +23,7 @@ Employee turnover is costly. Finding, hiring, and training a replacement can cos
 ## Results
 The model was evaluated using a Confusion Matrix to visualize the performance:
 
-*(Please upload the screenshot of your Confusion Matrix here)*
+![Confusion Matrix](colab.png)
 
 * **Accuracy:** [Insert your accuracy score here, e.g., 0.85]
 * **Key Insight:** Satisfaction level combined with tenure creates a strong predictor for potential resignation.

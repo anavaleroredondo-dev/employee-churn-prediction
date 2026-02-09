@@ -1,4 +1,4 @@
-# HR Analytics: Employee Churn Prediction 📉
+# HR Analytics: Employee Churn Prediction
 
 ## Project Overview
 This project focuses on **People Analytics**. The goal is to build a Machine Learning model capable of predicting whether an employee is likely to leave the company (Churn) based on factors such as satisfaction level, tenure, and department.
